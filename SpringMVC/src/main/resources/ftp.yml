@@ -1,0 +1,17 @@
+clients:
+  - code: reports
+    host: ftp.example.com
+    port: 21
+    username: report_user
+    password: secret
+    passiveMode: true
+    controlEncoding: UTF-8
+    connectTimeoutMs: 5000
+  - code: uploads
+    host: 192.168.1.50
+    port: 2121
+    username: upload_user
+    password: upload_pass
+    passiveMode: false
+    controlEncoding: UTF-8
+    connectTimeoutMs: 10000
